@@ -12,6 +12,10 @@
     --corCinza: #8d8d8d;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 .interface{
     max-width: 1380px;
     padding: 0 4%;
@@ -53,6 +57,8 @@ h1.titulo-section span{
     padding: 16px 0;
     position: fixed;
     width: 100%;
+    background-image: linear-gradient(to left, var(--corPreto) 70%, var(--corVerde) 30%);
+    z-index: 10;
 }
 
 header > .interface{
@@ -150,7 +156,7 @@ section.sobre-mim{
     margin: 24px 0;
 }
 
-.sobre-mim .btn-redes button {
+.sobre-mim .btn-redes button, footer .btn-redes button{
     width: 56px;
     height: 56px;
     font-size: 24px;
@@ -210,4 +216,88 @@ section.skills{
 .skills .btn-contato button{
     width: 200px;
     height: 48px;
+}
+
+/* Estilo do forulario */
+section.contato{
+    padding: 80px 0;
+}
+
+.contato > .interface{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contato .txt-contato p{
+    color: var(--corBranco);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.contato .txt-contato p i{
+    color: var(--corVerde);
+    font-size: 2rem;
+}
+
+.contato form{
+    width: 50%;
+}
+
+.contato form input, .contato form textarea{
+    width: 100%;
+    padding: 16px 10px;
+    background: transparent;
+    border: 2px solid var(--corVerde);
+    outline: none;
+    color: var(--corBranco);
+    font-size: 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.contato form .tel-proj{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contato form textarea{
+    resize: none;
+    height: 150px;
+}
+
+.contato form .btn-enviar input{
+    border-color: var(--corBranco);
+    transition: .5s;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.contato form .btn-enviar input:hover{
+    background-color: var(--corBranco);
+    color: var(--corVerde);
+    border-color: var(--corBranco);
+    
+}
+
+/* Estilo do rodapé */
+footer{
+    padding: 40px 0;
+}
+
+footer > .interface{
+    background-color: var(--corCinza);
+    display: flex;
+    justify-content: space-between;
+    color: var(--corBranco);
+    
+}
+
+footer .logo-footer img{
+    max-width: 90px;
+    margin-bottom: 16px;
 }

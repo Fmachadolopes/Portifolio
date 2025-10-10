@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,9 +9,11 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
+
 <body>
     <header>
         <div class="interface">
@@ -20,11 +23,11 @@
             </section>
             <nav class="menu-cabecalho">
                 <ul>
-                    <li><a href="#">Início</a></li>
-                    <li><a href="#">Sobre mim</a></li>
-                    <li><a href="#">Habilidades</a></li>
-                    <li><a href="a">Portifolio</a></li>
-                    <li><a href="#"><button>Contato</button></a></li>
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#sobre-mim">Sobre mim</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#">Portifolio</a></li>
+                    <li><a href="#contato"><button>Contato</button></a></li>
                 </ul>
             </nav>
 
@@ -34,13 +37,13 @@
 
     <main>
 
-        <section class="hero">
+        <section class="hero" id="hero">
             <div class="interface">
 
                 <div class="img-hero">
                     <img src="IMAGENS/Foto Perfil.o.jpeg" alt="Foto de perfil">
                 </div>
-                
+
                 <div class="txt-hero">
                     <h1>Seja Bem Vindo ao meu portifolio. <span>Só sucesso.</span></h1>
                     <p>Um dev mobile android entusiasta em novas tecnologias.</p>
@@ -50,20 +53,27 @@
             </div>
         </section>
 
-        <section class="sobre-mim">
+        <section class="sobre-mim" id="sobre-mim">
             <div class="interface">
                 <div class="txt-sobre">
                     <h1 class="titulo-section">Sobre <span>mim</span></h1>
                     <p>
-                     Olá, meu nome é Felipe Machado, tenho 25 anos e sou um desenvolvedor mobile android. Apaixonado por tecnologia desde criança, comecei a programar aos 20 anos e desde então venho aprimorando minhas habilidades. Tenho experiência em desenvolvimento de aplicativos Android utilizando Java e Kotlin, além de conhecimentos em design de interfaces e usabilidade. Estou sempre em busca de novos desafios e oportunidades para crescer profissionalmente.                           
+                        Olá, meu nome é Felipe Machado, tenho 25 anos e sou um desenvolvedor mobile android. Apaixonado
+                        por tecnologia desde criança, comecei a programar aos 20 anos e desde então venho aprimorando
+                        minhas habilidades. Tenho experiência em desenvolvimento de aplicativos Android utilizando Java
+                        e Kotlin, além de conhecimentos em design de interfaces e usabilidade. Estou sempre em busca de
+                        novos desafios e oportunidades para crescer profissionalmente.
                     </p>
 
                     <p>
-                        Atualmente, estou focado em me especializar em desenvolvimento mobile com Kotlin, buscando criar aplicativos inovadores e de alta qualidade. Estou aberto a colaborações e projetos que me permitam aplicar meus conhecimentos e aprender ainda mais. Vamos construir algo incrível juntos!
+                        Atualmente, estou focado em me especializar em desenvolvimento mobile com Kotlin, buscando criar
+                        aplicativos inovadores e de alta qualidade. Estou aberto a colaborações e projetos que me
+                        permitam aplicar meus conhecimentos e aprender ainda mais. Vamos construir algo incrível juntos!
 
                     <div class="btn-redes">
                         <a href="https://www.instagram.com/"><button><i class="bi bi-instagram"></i></button></a>
-                        <a href="https://www.linkedin.com/in/felipe-lopes-machado/"><button><i class="bi bi-linkedin"></i></i></button></a>
+                        <a href="https://www.linkedin.com/in/felipe-lopes-machado/"><button><i
+                                    class="bi bi-linkedin"></i></i></button></a>
                         <a href="https://github.com/Fmachadolopes"><button><i class="bi bi-github"></i></button></a>
                     </div>
 
@@ -76,7 +86,7 @@
             </div>
         </section>
 
-        <section class="skills">
+        <section class="skills" id="skills">
             <div class="interface">
 
                 <h1 class="titulo-section">Minhas <span>especialidades</span></h1>
@@ -88,7 +98,10 @@
                             <img src="IMAGENS/icone android.png" alt="icone de android">
                             <h2>Mobile <span>kotlin</span></h2>
                         </div>
-                        <p>Um especialista em desenvolvimento mobile com Kotlin é um profissional focado na criação de aplicativos nativos para o sistema operacional Android. Utilizando Kotlin, a linguagem de programação moderna e oficialmente recomendada pelo Google, esse desenvolvedor projeta, constrói e mantém aplicações de alta performance.</p>
+                        <p>Um especialista em desenvolvimento mobile com Kotlin é um profissional focado na criação de
+                            aplicativos nativos para o sistema operacional Android. Utilizando Kotlin, a linguagem de
+                            programação moderna e oficialmente recomendada pelo Google, esse desenvolvedor projeta,
+                            constrói e mantém aplicações de alta performance.</p>
                     </div>
 
                     <div class="box-skills">
@@ -96,7 +109,8 @@
                             <img src="IMAGENS/html.png" alt="icone de html">
                             <h2>HTML <span>CSS</span></h2>
                         </div>
-                        <p>Criação de páginas web estruturadas com HTML5 semântico e estilizadas com CSS3, com foco em design responsivo e compatibilidade entre navegadores</p>
+                        <p>Criação de páginas web estruturadas com HTML5 semântico e estilizadas com CSS3, com foco em
+                            design responsivo e compatibilidade entre navegadores</p>
                     </div>
 
                 </article>
@@ -108,6 +122,54 @@
             </div>
 
         </section>
+
+        <section class="contato" id="contato">
+
+            <div class="interface">
+
+                <div class="txt-contato">
+                    <h1 class="titulo-section">Entre em <span>contato</span></h1>
+                    <p><i class="bi bi-envelope-at"></i>lipemachado.sistema@gmail.com</p>
+                    <p><i class="bi bi-whatsapp"></i>(00) 00000-0000</p>
+                </div>
+
+                <form action="#">
+                    <input type="text" name="#" id="nome" placeholder="Seu nome completo">
+                    <input type="email" name="#" id="" placeholder="Seu melhor e-mail">
+                    <div class="tel-proj">
+
+                        <input type="tel" name="#" id="telefone" placeholder="Seu WhatsApp">
+                        <input type="text" name="#" id="projeto" placeholder="Qual e o projeto?">
+                    </div>
+                    <textarea name="#" id="Mensagem" placeholder="Fale mais sobre sua ideia"></textarea>
+
+                    <div class="btn-enviar">
+                        <input type="submit" value="Enviar">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <div class="interface">
+
+                <div class="logo-footer">
+                    <img src="IMAGENS/codigo-binario.png" alt="logo do portifólio footer">
+                    <p>CNPJ: 00.000.000/0000-00</p>
+                    <p>Todos os direitos reservados</p>
+                </div>
+
+                <div class="btn-redes">
+                    <a href="https://www.instagram.com/"><button><i class="bi bi-instagram"></i></button></a>
+                    <a href="https://www.linkedin.com/in/felipe-lopes-machado/"><button><i
+                                class="bi bi-linkedin"></i></i></button></a>
+                    <a href="https://github.com/Fmachadolopes"><button><i class="bi bi-github"></i></button></a>
+                </div>
+            </div>
+        </footer>
 
     </main>
 
