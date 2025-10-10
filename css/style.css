@@ -1,32 +1,32 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Plus Jakarta Sans", sans-serif;
 }
 
-:root{
+:root {
     --corVerde: #008000;
     --corPreto: #000000;
-    --corBranco:#FFFFFF;
+    --corBranco: #FFFFFF;
     --corCinza: #8d8d8d;
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
-.interface{
+.interface {
     max-width: 1380px;
     padding: 0 4%;
     margin: 0 auto;
 }
 
-body{
+body {
     background-color: var(--corCinza);
 }
 
-button{
+button {
     background-color: transparent;
     border: 2px solid var(--corBranco);
     border-radius: 8px;
@@ -36,23 +36,23 @@ button{
     transition: .5s;
 }
 
-button:hover{
+button:hover {
     background-color: var(--corBranco);
     color: var(--corVerde);
     transition: .5s;
 }
 
-h1.titulo-section{
+h1.titulo-section {
     font-size: 4rem;
     color: var(--corBranco);
 }
 
-h1.titulo-section span{
+h1.titulo-section span {
     color: var(--corVerde);
-}  
+}
 
- /*Estilo do cabeçalho*/
- header{
+/*Estilo do cabeçalho*/
+header {
     background-color: transparent;
     padding: 16px 0;
     position: fixed;
@@ -61,13 +61,13 @@ h1.titulo-section span{
     z-index: 10;
 }
 
-header > .interface{
+header>.interface {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-header .logotipo-cabecalho img{
+header .logotipo-cabecalho img {
     max-width: 100px;
 }
 
@@ -78,29 +78,84 @@ header nav.menu-cabecalho ul {
     gap: 56px;
 }
 
-header nav.menu-cabecalho a{
+header nav.menu-cabecalho a {
     color: var(--corBranco);
     text-decoration: none;
     font-size: 1.1rem;
     transition: .5s;
-} 
+}
 
-header nav.menu-cabecalho a:hover{
+header nav.menu-cabecalho a:hover {
     color: var(--corCinza);
 }
 
-header nav.menu-cabecalho button{
+header nav.menu-cabecalho button {
     width: 144px;
     height: 48px;
 }
 
+/* Estilo do menu mobile */
+.btn-menu-mobile, .menu-mobile {
+    display: none;
+
+}
+
+.btn-menu-mobile i {
+    font-size: 2.8rem;
+    color: var(--corPreto);
+}
+
+.menu-mobile {
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--corPreto);
+    text-align: right;
+    padding: 32px 0;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.menu-mobile ul {
+    list-style: none;
+    padding: 64px 0;
+}
+
+.menu-mobile ul li a {
+    color: var(--corVerde);
+    font-size: 1.4rem;
+    text-decoration: none;
+    padding: 24px;
+    display: block;
+    transition: .2s;
+}
+
+.menu-mobile ul li a:hover {
+    background-color: var(--corBranco);
+    color: var(--corPreto);
+
+}
+
+.menu-mobile .bi-x-lg {
+    font-size: 2rem;
+    color: var(--corVerde);
+    padding: 24px;
+}
+
+.menu-mobile.abrir-menu {
+    left: 0;
+    pointer-events: initial;
+}
+
 /*Estilo da hero*/
-section.hero{
+section.hero {
     background-image: linear-gradient(to left, var(--corPreto) 70%, var(--corVerde) 30%);
     padding-top: 144px;
 }
 
-.hero > .interface{
+.hero>.interface {
     display: flex;
     align-items: center;
     gap: 120px;
@@ -109,54 +164,55 @@ section.hero{
 .hero .img-hero {
     line-height: 0;
 }
-    
 
-.hero .txt-hero h1{
+
+.hero .txt-hero h1 {
     font-size: 3rem;
     color: var(--corVerde);
     font-weight: 300;
 }
 
-.hero .txt-hero h1 span{
+.hero .txt-hero h1 span {
     color: var(--corVerde);
     display: block;
     font-weight: 800;
     font-size: 4rem;
 }
 
-.hero .txt-hero p{
+.hero .txt-hero p {
     color: var(--corVerde);
     line-height: 1.6;
     font-size: 1.2rem;
     margin: 24px 0;
 }
 
-.hero .txt-hero button{
+.hero .txt-hero button {
     width: 200px;
     height: 48px;
     color: var(--corVerde);
 }
 
 /*Estilo sobre mim*/
-section.sobre-mim{
+section.sobre-mim {
     padding: 80px 0;
 }
 
-.sobre-mim > .interface{
+.sobre-mim>.interface {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 96px;
 }
 
-.sobre-mim .txt-sobre p{
+.sobre-mim .txt-sobre p {
     color: var(--corBranco);
     text-align: justify;
     line-height: 1.6;
     margin: 24px 0;
 }
 
-.sobre-mim .btn-redes button, footer .btn-redes button{
+.sobre-mim .btn-redes button,
+footer .btn-redes button {
     width: 56px;
     height: 56px;
     font-size: 24px;
@@ -164,71 +220,71 @@ section.sobre-mim{
 }
 
 /* Estilo da seção habilidade */
-section.skills{
+section.skills {
     background-color: var(--corPreto);
     padding: 80px 0;
 }
 
-.skills article{
+.skills article {
     display: grid;
     grid-template: 1fr 1fr / 1fr 1fr;
     gap: 16px;
     margin: 24px 0;
 }
 
-.skills .box-skills{
+.skills .box-skills {
     background-color: var(--corVerde);
     padding: 24px;
     border-radius: 16px;
 }
 
-.box-skills .icon-skills{
+.box-skills .icon-skills {
     display: flex;
     align-items: center;
     gap: 32px;
     margin-bottom: 16px;
 }
 
-.box-skills .icon-skills img{
+.box-skills .icon-skills img {
     max-width: 50px;
 }
 
-.icon-skills h2{
+.icon-skills h2 {
     color: var(--corBranco);
     font-size: 1.5rem;
 }
 
-.icon-skills h2 span{
+.icon-skills h2 span {
     color: var(--corPreto);
 }
 
-.box-skills p{
+.box-skills p {
     color: var(--corBranco);
     text-align: justify;
     line-height: 1.6;
 }
 
-.skills .btn-contato{
+.skills .btn-contato {
     text-align: center;
 
 }
 
-.skills .btn-contato button{
+.skills .btn-contato button {
     width: 200px;
     height: 48px;
 }
 
 /* Estilo do forulario */
-section.contato{
+section.contato {
     padding: 80px 0;
 }
 
-.contato > .interface{
+.contato>.interface {
     display: flex;
     justify-content: space-between;
 }
 
-.contato .txt-contato p{
+.contato .txt-contato p {
     color: var(--corBranco);
     font-size: 1.2rem;
     display: flex;
@@ -237,16 +293,17 @@ section.contato{
     margin: 16px 0;
 }
 
-.contato .txt-contato p i{
+.contato .txt-contato p i {
     color: var(--corVerde);
     font-size: 2rem;
 }
 
-.contato form{
+.contato form {
     width: 50%;
 }
 
-.contato form input, .contato form textarea{
+.contato form input,
+.contato form textarea {
     width: 100%;
     padding: 16px 10px;
     background: transparent;
@@ -258,18 +315,18 @@ section.contato{
     margin-bottom: 8px;
 }
 
-.contato form .tel-proj{
+.contato form .tel-proj {
     display: flex;
     align-items: center;
     gap: 8px;
 }
 
-.contato form textarea{
+.contato form textarea {
     resize: none;
     height: 150px;
 }
 
-.contato form .btn-enviar input{
+.contato form .btn-enviar input {
     border-color: var(--corBranco);
     transition: .5s;
     cursor: pointer;
@@ -277,27 +334,27 @@ section.contato{
     font-size: 1.2rem;
 }
 
-.contato form .btn-enviar input:hover{
+.contato form .btn-enviar input:hover {
     background-color: var(--corBranco);
     color: var(--corVerde);
     border-color: var(--corBranco);
-    
+
 }
 
 /* Estilo do rodapé */
-footer{
+footer {
     padding: 40px 0;
 }
 
-footer > .interface{
+footer>.interface {
     background-color: var(--corCinza);
     display: flex;
     justify-content: space-between;
     color: var(--corBranco);
-    
+
 }
 
-footer .logo-footer img{
+footer .logo-footer img {
     max-width: 90px;
     margin-bottom: 16px;
 }
